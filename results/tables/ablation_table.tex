@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\caption{Component ablation (mean over seeds). Harm rates in the stationary and drift regimes; target $\alpha=0.10$.}
+\label{tab:abl}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Variant & Harm (stat.) & Harm (drift) & Burn (stat.) & Held (drift) \\
+\midrule
+Full DNH & 0.063 & 0.003 & 13.0 & 100\% \\
+-- calibration & 0.139 & 0.005 & 28.9 & 100\% \\
+-- blast cap & 0.063 & 0.004 & 19.3 & 100\% \\
+-- drift suspension & 0.063 & 0.154 & 13.0 & 0\% \\
+\bottomrule
+\end{tabular}
+\end{table}

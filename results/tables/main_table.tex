@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.2}
+\caption{Main results on the stationary regime (mean$\pm$std over 10 seeds). Target $\alpha=0.1$.}
+\label{tab:main}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & Avail.\,(\%) & MTTR\,(s) & Harm rate & Budget burn & Autonomy \\
+\midrule
+B1 Passive & 83.329$\pm$0.118 & 600.143$\pm$4.246 & 0.000$\pm$0.000 & 0.000$\pm$0.000 & 0.000$\pm$0.000 \\
+B2 Unguarded & 98.017$\pm$0.038 & 71.399$\pm$1.377 & 0.337$\pm$0.007 & 103.642$\pm$4.089 & 1.000$\pm$0.000 \\
+B3 Static & 97.196$\pm$0.035 & 100.959$\pm$1.253 & 0.111$\pm$0.008 & 16.018$\pm$1.027 & 0.378$\pm$0.007 \\
+B4 Filter & 97.470$\pm$0.037 & 91.087$\pm$1.328 & 0.139$\pm$0.011 & 28.850$\pm$2.022 & 0.522$\pm$0.022 \\
+B5 Human & 91.436$\pm$0.037 & 308.290$\pm$1.321 & 0.000$\pm$0.000 & 0.000$\pm$0.000 & 0.635$\pm$0.007 \\
+DNH (ours) & 97.198$\pm$0.050 & 100.888$\pm$1.816 & 0.063$\pm$0.005 & 12.950$\pm$1.126 & 0.310$\pm$0.021 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,13 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: StressChaos
+metadata:
+  name: dnh-cpu-stress
+  namespace: chaos-mesh
+spec:
+  mode: one
+  selector:
+    namespaces: [default]
+    labelSelectors: {app: productcatalogservice}
+  stressors:
+    cpu: {workers: 2, load: 90}
+  duration: "60s"

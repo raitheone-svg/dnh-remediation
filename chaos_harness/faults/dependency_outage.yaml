@@ -1,0 +1,18 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: dnh-dependency-partition
+  namespace: chaos-mesh
+spec:
+  action: partition
+  mode: all
+  direction: to
+  selector:
+    namespaces: [default]
+    labelSelectors: {app: checkoutservice}
+  target:
+    mode: all
+    selector:
+      namespaces: [default]
+      labelSelectors: {app: paymentservice}
+  duration: "45s"

@@ -1,0 +1,45 @@
+# Default experiment configuration for the DNH remediation study.
+# All experiments are reproducible from these values + the fixed seed list.
+
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # 10 seeds for mean +/- std and significance tests
+
+simulator:
+  n_incidents: 2000
+  d_features: 8
+  base_harm_logit: -1.1
+  feature_harm_weight: 1.4
+  estimator_noise: 0.9
+  cascade_fraction: 0.18
+  cascade_harm_boost: 1.7
+  cascade_drift_shift: 1.6
+  cascade_drift_sign: -1.0
+  cascade_burst_len: 25
+  mu_D0: 120.0
+  cv_D0: 0.35
+  mu_passive: 600.0
+  gain_mean: 90.0
+  gain_sd: 25.0
+  T_det: 10.0
+  T_rb: 20.0
+  rho_alpha: 1.6
+  rho_beta: 4.0
+  harm_margin_m: 2.0
+
+controller:
+  alpha: 0.10
+  delta: 0.05
+  rho_max: 0.35
+  bound: hoeffding        # hoeffding | bernstein
+  kappa: 0.5
+  alpha_min: 0.01
+  alpha_max: 0.25
+  beta_budget: 0.30
+  delta_drift: 0.01
+
+estimator_kind: gbdt       # gbdt | logreg
+
+sensitivity:
+  alphas: [0.02, 0.05, 0.10, 0.15, 0.20]
+  rho_max: [0.15, 0.25, 0.35, 0.50, 0.75]
+  calib_sizes: [200, 500, 1000, 2000]
+  cascade_intensity: [0.0, 0.1, 0.2, 0.3, 0.4]
