@@ -11,7 +11,7 @@ import sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-import run_main, run_ablation, run_sensitivity  # noqa: E402  (same dir)
+import run_main, run_ablation, run_sensitivity, run_robustness  # noqa: E402  (same dir)
 from dnh.common import get_logger
 
 
@@ -23,8 +23,10 @@ def main():
     run_main.main(cfg)
     log.info("=== [2/3] ablation + mechanisms ===")
     run_ablation.main(cfg)
-    log.info("=== [3/3] sensitivity / stress ===")
+    log.info("=== [3/4] sensitivity / stress ===")
     run_sensitivity.main(cfg)
+    log.info("=== [4/4] robustness + overhead ===")
+    run_robustness.main(cfg)
     log.info(f"All experiments complete in {time.time()-t0:.0f}s. "
              f"See results/tables and results/figures.")
 

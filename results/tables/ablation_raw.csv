@@ -9,6 +9,16 @@ Full DNH,stationary,6,0.069,14.146216319497197,0.3105,True
 Full DNH,stationary,7,0.0615,12.854959221109521,0.2865,True
 Full DNH,stationary,8,0.0645,13.137583009146052,0.327,True
 Full DNH,stationary,9,0.056,11.23294795713001,0.296,True
+Full DNH,stationary,10,0.0785,16.142629111111916,0.3235,True
+Full DNH,stationary,11,0.059,12.166346876980924,0.2925,True
+Full DNH,stationary,12,0.07,14.875670003919087,0.3365,True
+Full DNH,stationary,13,0.0645,13.546521833556735,0.313,True
+Full DNH,stationary,14,0.06,12.708381309782343,0.298,True
+Full DNH,stationary,15,0.0635,13.505274836710008,0.303,True
+Full DNH,stationary,16,0.063,13.255802438433971,0.316,True
+Full DNH,stationary,17,0.0735,15.768910034646415,0.334,True
+Full DNH,stationary,18,0.056,11.391834251096011,0.307,True
+Full DNH,stationary,19,0.0735,15.477485147192837,0.3195,True
 Full DNH,drift,0,0.006,1.487129550264822,0.0265,True
 Full DNH,drift,1,0.0005,0.07286698818246214,0.007,True
 Full DNH,drift,2,0.007,1.6280194696248707,0.0315,True
@@ -19,6 +29,16 @@ Full DNH,drift,6,0.006,1.1379257332816723,0.0185,True
 Full DNH,drift,7,0.0065,1.4165421702365988,0.019,True
 Full DNH,drift,8,0.002,0.308960156938933,0.006,True
 Full DNH,drift,9,0.0025,0.6116953456157651,0.01,True
+Full DNH,drift,10,0.007,1.2873907719305895,0.02,True
+Full DNH,drift,11,0.002,0.44204463229624924,0.0055,True
+Full DNH,drift,12,0.0005,0.0919106893260032,0.0025,True
+Full DNH,drift,13,0.0,0.0,0.0015,True
+Full DNH,drift,14,0.0,0.0,0.0055,True
+Full DNH,drift,15,0.001,0.20522775503204727,0.0015,True
+Full DNH,drift,16,0.0,0.0,0.001,True
+Full DNH,drift,17,0.003,0.7173337935584382,0.007,True
+Full DNH,drift,18,0.0015,0.26587417505966265,0.0035,True
+Full DNH,drift,19,0.0045,1.024155805854565,0.015,True
 -- calibration,stationary,0,0.1375,28.097866064754005,0.528,False
 -- calibration,stationary,1,0.1435,29.84748635838191,0.551,False
 -- calibration,stationary,2,0.116,25.236542272578745,0.4765,False
@@ -29,6 +49,16 @@ Full DNH,drift,9,0.0025,0.6116953456157651,0.01,True
 -- calibration,stationary,7,0.135,28.444920718247538,0.521,False
 -- calibration,stationary,8,0.138,27.949095149615594,0.5085,False
 -- calibration,stationary,9,0.1375,27.84396581081341,0.5115,False
+-- calibration,stationary,10,0.145,30.325537745166887,0.528,False
+-- calibration,stationary,11,0.139,28.780369041194568,0.5265,False
+-- calibration,stationary,12,0.1475,30.76979620482038,0.5665,False
+-- calibration,stationary,13,0.138,29.05002665453081,0.533,False
+-- calibration,stationary,14,0.1365,29.025678063672117,0.5025,False
+-- calibration,stationary,15,0.1525,32.96799196139262,0.5285,False
+-- calibration,stationary,16,0.1385,29.05524690579398,0.517,False
+-- calibration,stationary,17,0.141,30.09718514009328,0.5325,False
+-- calibration,stationary,18,0.128,26.296541178053644,0.5225,False
+-- calibration,stationary,19,0.163,34.09019886522809,0.5565,False
 -- calibration,drift,0,0.0105,2.417826774691126,0.0365,True
 -- calibration,drift,1,0.002,0.32065852082533297,0.009,True
 -- calibration,drift,2,0.0105,2.6711113161291777,0.041,True
@@ -39,6 +69,16 @@ Full DNH,drift,9,0.0025,0.6116953456157651,0.01,True
 -- calibration,drift,7,0.0115,2.688722016374152,0.032,True
 -- calibration,drift,8,0.0025,0.4159430242132611,0.007,True
 -- calibration,drift,9,0.003,0.672165795108782,0.015,True
+-- calibration,drift,10,0.012,2.269607946058281,0.028,True
+-- calibration,drift,11,0.0035,0.641516321935347,0.0085,True
+-- calibration,drift,12,0.0015,0.2801538083835047,0.0035,True
+-- calibration,drift,13,0.0,0.0,0.0025,True
+-- calibration,drift,14,0.0005,0.13691700460911257,0.007,True
+-- calibration,drift,15,0.001,0.23190478585432428,0.0025,True
+-- calibration,drift,16,0.0005,0.05392631842525071,0.002,True
+-- calibration,drift,17,0.0045,0.9548193806805275,0.0095,True
+-- calibration,drift,18,0.002,0.34296114171862,0.006,True
+-- calibration,drift,19,0.0065,1.476465709521888,0.022,True
 -- blast cap,stationary,0,0.062,18.80159234341526,0.3605,True
 -- blast cap,stationary,1,0.0615,17.530962302662065,0.355,True
 -- blast cap,stationary,2,0.059,20.627852463527603,0.312,True
@@ -49,6 +89,16 @@ Full DNH,drift,9,0.0025,0.6116953456157651,0.01,True
 -- blast cap,stationary,7,0.057,17.392340470101182,0.3,True
 -- blast cap,stationary,8,0.0655,19.259913852986372,0.3425,True
 -- blast cap,stationary,9,0.0625,20.583530149153447,0.3105,True
+-- blast cap,stationary,10,0.0755,21.17996221211351,0.35,True
+-- blast cap,stationary,11,0.06,17.7125314501302,0.3035,True
+-- blast cap,stationary,12,0.059,18.390926435957354,0.32,True
+-- blast cap,stationary,13,0.07,21.443036429634706,0.343,True
+-- blast cap,stationary,14,0.067,22.570143787963026,0.336,True
+-- blast cap,stationary,15,0.0755,23.546054512580298,0.3635,True
+-- blast cap,stationary,16,0.061,18.985769882070365,0.334,True
+-- blast cap,stationary,17,0.068,20.994344795134474,0.3555,True
+-- blast cap,stationary,18,0.051,16.015523844217057,0.3205,True
+-- blast cap,stationary,19,0.0655,19.214394999950176,0.325,True
 -- blast cap,drift,0,0.009,3.5313694567013436,0.0345,True
 -- blast cap,drift,1,0.002,1.002203773808353,0.009,True
 -- blast cap,drift,2,0.0095,3.187247359176338,0.0375,True
@@ -59,6 +109,16 @@ Full DNH,drift,9,0.0025,0.6116953456157651,0.01,True
 -- blast cap,drift,7,0.0045,1.382251246111187,0.0225,True
 -- blast cap,drift,8,0.0015,0.3211773823198617,0.006,True
 -- blast cap,drift,9,0.0045,1.9260750413896854,0.0145,True
+-- blast cap,drift,10,0.0065,1.5578998976990006,0.0155,True
+-- blast cap,drift,11,0.004,1.5176056245920289,0.007,True
+-- blast cap,drift,12,0.0,0.0,0.0015,True
+-- blast cap,drift,13,0.0,0.0,0.0015,True
+-- blast cap,drift,14,0.0005,0.19762630849025722,0.0055,True
+-- blast cap,drift,15,0.001,0.187764702510763,0.0015,True
+-- blast cap,drift,16,0.0,0.0,0.0015,True
+-- blast cap,drift,17,0.004,1.1866803847418965,0.009,True
+-- blast cap,drift,18,0.001,0.22389953596165188,0.0045,True
+-- blast cap,drift,19,0.005,1.5861225634005525,0.018,True
 -- drift suspension,stationary,0,0.062,12.862967093518465,0.332,True
 -- drift suspension,stationary,1,0.0625,12.379023070897823,0.329,True
 -- drift suspension,stationary,2,0.0535,11.239051770053173,0.271,True
@@ -69,6 +129,16 @@ Full DNH,drift,9,0.0025,0.6116953456157651,0.01,True
 -- drift suspension,stationary,7,0.0615,12.854959221109521,0.2865,True
 -- drift suspension,stationary,8,0.0645,13.137583009146052,0.327,True
 -- drift suspension,stationary,9,0.056,11.23294795713001,0.296,True
+-- drift suspension,stationary,10,0.0785,16.142629111111916,0.3235,True
+-- drift suspension,stationary,11,0.059,12.166346876980924,0.2925,True
+-- drift suspension,stationary,12,0.07,14.875670003919087,0.3365,True
+-- drift suspension,stationary,13,0.0645,13.546521833556735,0.313,True
+-- drift suspension,stationary,14,0.06,12.708381309782343,0.298,True
+-- drift suspension,stationary,15,0.0635,13.505274836710008,0.303,True
+-- drift suspension,stationary,16,0.063,13.255802438433971,0.316,True
+-- drift suspension,stationary,17,0.0735,15.768910034646415,0.334,True
+-- drift suspension,stationary,18,0.056,11.391834251096011,0.307,True
+-- drift suspension,stationary,19,0.0735,15.477485147192837,0.3195,True
 -- drift suspension,drift,0,0.17,34.497294413263376,0.454,False
 -- drift suspension,drift,1,0.1495,31.516283147584133,0.43,False
 -- drift suspension,drift,2,0.13,26.980959521870012,0.3755,False
@@ -79,3 +149,13 @@ Full DNH,drift,9,0.0025,0.6116953456157651,0.01,True
 -- drift suspension,drift,7,0.131,28.00285783370981,0.343,False
 -- drift suspension,drift,8,0.156,31.86090328392745,0.3995,False
 -- drift suspension,drift,9,0.1495,31.25016826707051,0.378,False
+-- drift suspension,drift,10,0.134,26.882976942472787,0.3765,False
+-- drift suspension,drift,11,0.177,36.74920842195456,0.4625,False
+-- drift suspension,drift,12,0.1445,30.88490128117271,0.38,False
+-- drift suspension,drift,13,0.135,28.442852955374583,0.3795,False
+-- drift suspension,drift,14,0.1195,25.983643096256785,0.335,False
+-- drift suspension,drift,15,0.1745,35.603572397662084,0.437,False
+-- drift suspension,drift,16,0.1565,33.741728965200075,0.4185,False
+-- drift suspension,drift,17,0.173,36.28935156132029,0.4225,False
+-- drift suspension,drift,18,0.141,29.330037850071463,0.395,False
+-- drift suspension,drift,19,0.174,37.29972883094467,0.435,False

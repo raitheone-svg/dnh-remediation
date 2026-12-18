@@ -1,0 +1,36 @@
+06:20:51 | INFO | === [1/3] main comparison ===
+06:20:51 | INFO | Main experiment: 20 seeds, n=2000, alpha=0.1
+06:21:05 | INFO | Aggregate (mean):
+      method  availability_pct_mean  mttr_s_mean  harm_rate_mean  budget_burn_sev_mean  autonomy_rate_mean  false_escalation_rate_mean
+  B1_passive                 83.352      599.320           0.000                 0.000               0.000                       0.000
+B2_unguarded                 98.017       71.395           0.338               104.129               1.000                       0.000
+   B3_static                 97.198      100.866           0.110                15.976               0.377                       0.395
+   B4_filter                 97.479       90.772           0.141                29.448               0.527                       0.265
+    B5_human                 91.437      308.271           0.000                 0.000               0.633                       0.000
+         DNH                 97.203      100.703           0.064                13.417               0.312                       0.393
+06:22:14 | INFO | Wrote main_table.tex, figures, and CSVs.
+06:22:14 | INFO | === [2/3] ablation + mechanisms ===
+06:24:08 | INFO | Ablation summary (stationary | drift harm):
+            variant  harm_mean_stat  harm_mean_drift  burn_mean_stat  bound_held_frac_drift
+           Full DNH           0.064            0.003          13.417                    1.0
+     -- calibration           0.141            0.004          29.448                    1.0
+       -- blast cap           0.064            0.003          19.667                    1.0
+-- drift suspension           0.064            0.154          13.417                    0.0
+06:24:10 | INFO | Budget coupling: alpha_t range [0.010, 0.250]
+06:24:11 | INFO | Wrote ablation tables, budget trace, martingale trace, and figures.
+06:24:11 | INFO | === [3/4] sensitivity / stress ===
+06:29:28 | INFO | Sensitivity sweeps complete; wrote sensitivity.csv and 4 figures.
+06:29:28 | INFO | === [4/4] robustness + overhead ===
+06:32:13 | INFO | Robustness to harm-model misspecification:
+           config  harm_mean  harm_ci95  autonomy_mean  bound_held_frac
+             base      0.064      0.003          0.312              1.0
+    low harm rate      0.064      0.003          0.412              1.0
+   high harm rate      0.065      0.004          0.238              1.0
+ noisier features      0.064      0.003          0.265              1.0
+ cleaner features      0.064      0.003          0.358              1.0
+small repair gain      0.064      0.003          0.312              1.0
+large repair gain      0.064      0.003          0.312              1.0
+slow safe default      0.064      0.003          0.312              1.0
+06:32:13 | INFO | Bound held across all configs x seeds: 100.0%
+06:32:15 | INFO | Gate overhead: 31.5 us/incident (63.0 ms for 2000 incidents)
+06:32:15 | INFO | All experiments complete in 684s. See results/tables and results/figures.

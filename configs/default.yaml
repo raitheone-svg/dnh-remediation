@@ -1,7 +1,7 @@
 # Default experiment configuration for the DNH remediation study.
 # All experiments are reproducible from these values + the fixed seed list.
 
-seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # 10 seeds for mean +/- std and significance tests
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]   # 20 seeds for robust stats + significance
 
 simulator:
   n_incidents: 2000

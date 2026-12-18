@@ -116,6 +116,20 @@ def fig_ablation_grouped(labels, harm_stat, harm_drift, ci_stat, ci_drift,
     _save(fig, outdir, name)
 
 
+def fig_robustness(configs, harm_mean, harm_ci, alpha, outdir, name="fig_robustness"):
+    fig, ax = plt.subplots(figsize=(7.0, 4.0))
+    x = np.arange(len(configs))
+    ax.bar(x, harm_mean, yerr=harm_ci, capsize=3, color="#CC79A7",
+           edgecolor="black", linewidth=0.5)
+    ax.axhline(alpha, color="red", ls="--", lw=1.5, label=f"ceiling $\\alpha={alpha}$")
+    ax.set_xticks(x)
+    ax.set_xticklabels(configs, rotation=25, ha="right")
+    ax.set_ylabel("Realised harm rate")
+    ax.set_title("Robustness to harm-model misspecification")
+    ax.legend()
+    _save(fig, outdir, name)
+
+
 def fig_sensitivity(x, y_mean, y_ci, xlabel, title, outdir, name,
                     hline=None, hlabel=None, logx=False):
     fig, ax = plt.subplots(figsize=(5.8, 4.2))

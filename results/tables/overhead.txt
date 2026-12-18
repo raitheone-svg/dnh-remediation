@@ -1,0 +1,2 @@
+online decision loop over 2000 incidents: 63.0 ms/run
+per-incident gate overhead: 31.5 microseconds

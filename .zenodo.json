@@ -1,0 +1,13 @@
+{
+  "title": "DNH-Remediation: Reproducible code and experiments for \"Do-No-Harm Reliability Guarantees for Autonomous AI Remediation\"",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "description": "Reproducible software artifact for the manuscript \"Do-No-Harm Reliability Guarantees for Autonomous AI Remediation\" (IEEE Transactions on Reliability). Includes the Error-Budget-Aware Do-No-Harm controller, the incident-stream simulator, baselines, tests, and the experiment suite that regenerates all tables and figures via a single command (python experiments/run_all.py): main comparison, ablation, sensitivity, and harm-model robustness studies, plus a per-incident overhead measurement. CPU-only, 20 seeds, fixed for determinism. A Kubernetes/Chaos Mesh harness for systems-level validation is included under chaos_harness/. No proprietary, production, or personally identifiable data is used.",
+  "creators": [
+    {"name": "Chanda, Manash", "affiliation": "Meghnad Saha Institute of Technology, Kolkata, West Bengal, India"},
+    {"name": "Bandopadhyay, Sarthak Saptarshi", "affiliation": "Independent Researcher, Dallas, TX, USA"},
+    {"name": "Rai, Akhilesh", "affiliation": "Independent Researcher, Pune, India"}
+  ],
+  "keywords": ["autonomous remediation", "large language model agents", "risk-controlling calibration", "error budget", "blast radius", "chaos engineering", "reliability", "site reliability engineering"]
+}
